@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Nome": "Empresa Alpha",
+    "Email": "contato@alpha.com",
+    "RespostaEmail": true,
+    "ReuniaoMarcada": true,
+    "CrmAtualizado": true,
+    "HistoricoCompras": true
+  },
+  {
+    "Id": 2,
+    "Nome": "Empresa Beta",
+    "Email": "beta@empresa.com",
+    "RespostaEmail": false,
+    "ReuniaoMarcada": false,
+    "CrmAtualizado": true,
+    "HistoricoCompras": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tSHKkf9YzGmqqvpa+0EbECQ8IIB09IRhEYHvZzaeKgE=",
+  "Source": "buddyTech.api",
+  "BasePath": "_content/buddyTech.api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
